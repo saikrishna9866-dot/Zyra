@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.joblib
+*.csv
+!emails_template.csv
+!examples.csv
+*.eml
+*.db
+*.json
+.env
+models/
+datasets/
+zyra_inbox/
+*.pkl
+*.pyc
+.env.*

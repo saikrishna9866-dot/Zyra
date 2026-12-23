@@ -1,0 +1,30 @@
+thread_id,subject,body,topic,important,urgent,risk_review,split
+a01,Interview invitation,Please confirm your interview slot by 5 pm today.,recruitment,1,1,0,train
+a02,Next steps,We would like to schedule a call next week. Can you share availability?,recruitment,1,0,0,train
+a03,Your job digest,See this week's recommended jobs.,recruitment,0,0,0,train
+a04,Exam venue changed,Tomorrow morning's exam has moved to the north campus.,education,1,1,0,train
+a05,Project feedback,Please revise your project before next Friday.,education,1,0,0,train
+a06,Campus bulletin,Read about the garden opening last month.,education,0,0,0,train
+a07,Project approval needed,Please review the budget and reply by noon today.,work,1,1,0,train
+a07,Re Project approval needed,Could you confirm the revised amount before noon?,work,1,1,0,train
+a08,Quarterly meeting,Please prepare the quarterly report for next week.,work,1,0,0,train
+a09,Office bulletin,See photos from the staff picnic.,work,0,0,0,train
+a10,Payment failed,Your rent payment failed. Please review your account today.,finance,1,1,0,train
+a11,Monthly statement,Your monthly statement is ready to view. No action needed.,finance,0,0,0,train
+a12,Receipt,Your order has been paid in full. Keep this for your records.,finance,0,0,0,train
+a13,Family visit,Can you confirm the dates for our visit next month?,personal,1,0,0,train
+a14,Pickup change,Please pick me up at the station this afternoon.,personal,1,1,0,train
+a15,Weekly reading list,See our most popular stories this week.,newsletter,0,0,0,train
+a16,Last chance today,Save on shoes before midnight. Shop our sale.,promotion,0,0,0,train
+a17,Sponsored offer,Get a discount on your next order.,promotion,0,0,0,train
+a18,Prize notice,An unknown sender requests a fee to release an unexpected prize.,other,0,0,1,train
+a19,Unrecognized activity,An unfamiliar notice reports a transfer that you did not initiate. Verify independently.,finance,1,1,1,train
+a20,Social update,See the most popular posts from this month.,other,0,0,0,train
+b01,Final hours,Our sale ends today. Save on your next order.,promotion,0,0,0,validation
+b02,Revised interview slot,Can you confirm the new time by this afternoon?,recruitment,1,1,0,validation
+b03,Course update,Please review your project feedback before next week.,education,1,0,0,validation
+b04,Weekly news,Read the most popular stories from this month.,newsletter,0,0,0,validation
+c01,Travel update,My train was cancelled. Please call me this morning.,personal,1,1,0,test
+c02,Job alerts,See new roles matching your preferences.,recruitment,0,0,0,test
+c03,Contract review,Please check the draft before next Thursday.,work,1,0,0,test
+c04,Your payment receipt,We received your payment. No further action is needed.,finance,0,0,0,test

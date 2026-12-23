@@ -1,0 +1,16 @@
+              precision    recall  f1-score   support
+
+   education     1.0000    1.0000    1.0000       500
+     finance     1.0000    1.0000    1.0000       500
+  newsletter     1.0000    0.8300    0.9071       500
+       other     0.9528    0.8480    0.8974       500
+    personal     0.9747    1.0000    0.9872       500
+   promotion     1.0000    1.0000    1.0000       500
+ recruitment     0.7432    0.9320    0.8270       500
+    shopping     1.0000    1.0000    1.0000       500
+      social     1.0000    1.0000    1.0000       500
+        work     1.0000    1.0000    1.0000       500
+
+    accuracy                         0.9610      5000
+   macro avg     0.9671    0.9610    0.9619      5000
+weighted avg     0.9671    0.9610    0.9619      5000
